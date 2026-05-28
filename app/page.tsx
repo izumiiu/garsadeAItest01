@@ -130,7 +130,7 @@ function Contact() {
         rel="noopener noreferrer"
         className="mt-2 inline-block font-medium underline underline-offset-4"
       >
-        idea.agi.nu.ac.th
+        peerawat.ez@gmail.com
       </a>
     </section>
   );
